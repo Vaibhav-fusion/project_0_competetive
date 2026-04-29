@@ -394,7 +394,7 @@ export default function DuelsMatchupPage() {
                 </div>
                 <h2 className="text-2xl font-bold mb-2 text-white">Friendly Match</h2>
                 <p className="text-neutral-400 mb-4">
-                  Create a private room or join a friend's room. No crown changes.
+                  Create a private room or join a friend&apos;s room. No crown changes.
                 </p>
 
                 <div className="space-y-2 text-sm text-neutral-500 mb-6">

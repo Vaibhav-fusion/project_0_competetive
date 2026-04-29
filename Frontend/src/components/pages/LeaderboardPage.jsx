@@ -256,7 +256,7 @@ export default function LeaderboardPage() {
                                 ) : (
                                     <tr>
                                         <td colSpan="5" className="px-6 py-12 text-center text-neutral-500">
-                                            No players found matching "{searchQuery}"
+                                            No players found matching &quot;{searchQuery}&quot;
                                         </td>
                                     </tr>
                                 )}
